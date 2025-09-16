@@ -1,0 +1,98 @@
+.navbar {
+  background-color: #cdb4db;
+  height: 60px;
+  width: 1680px;
+  display: flex;              
+  align-items: flex-start;    
+  margin: 0;                  
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  margin: 0;
+}
+
+.about {
+  margin-left: auto;          
+  color: #ffc8dd;
+  background-color: #cdb4db;
+  height: 60px;
+  width: 60px;
+  border: none;
+  transition: .50s;
+}
+.about:hover {
+  background-color: #ffc8dd;
+  color:#cdb4db;
+} 
+
+.contact {         
+  color: #ffc8dd;
+  background-color: #cdb4db;
+  height: 60px;
+  width: 60px;
+  border: none;
+  transition: .50s;
+}
+
+.contact:hover {
+  background-color: #ffc8dd;
+  color:#cdb4db;
+}
+
+.product {         
+  color: #ffc8dd;
+  background-color: #cdb4db;
+  height: 60px;
+  width: 60px;
+  border: none;
+  transition: .50s;
+}
+
+.product:hover {
+  background-color: #ffc8dd;
+  color:#cdb4db;
+}
+.home {         
+  color: #ffc8dd;
+  background-color: #cdb4db;
+  height: 60px;
+  width: 60px;
+  border: none;
+  transition: .50s;
+}
+
+.home:hover {
+  background-color: #ffc8dd;
+  color:#cdb4db;
+}
+
+  .about a {
+  text-decoration: none;  
+  color: inherit;          
+  display: block;          
+}
+  .home a {
+  text-decoration: none;  
+  color: inherit;          
+  display: block;          
+}
+  .contact a {
+  text-decoration: none;  
+  color: inherit;          
+  display: block;          
+}
+  .product a {
+  text-decoration: none;  
+  color: inherit;          
+  display: block;          
+}
+
+
+body {
+  margin: 0px;
+}
+
+
+
